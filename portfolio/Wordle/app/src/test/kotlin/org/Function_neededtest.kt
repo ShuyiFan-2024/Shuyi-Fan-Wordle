@@ -12,6 +12,13 @@ class Function_neededtest
     }
 
     @Test
+    fun testreadWordList(){
+        var file_name = "test.txt"
+        var a = readWordList(file_name)
+        assertEquals(a,listOf("hello","found","world"))
+    }
+
+    @Test
     fun testpickRandomWord(){
         val chosen_word =mutableListOf("apple","mango","lemmon","peach","grape")
         val result = pickRandomWord(chosen_word)
